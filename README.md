@@ -1,9 +1,6 @@
-markdown
 # Nashville Housing Data Cleaning in MySQL
 
 I cleaned **56,636 raw Nashville property sales records** using **MySQL** and **HeidiSQL** (`ROW_NUMBER()`, CTEs, self-joins, `CASE`, `STR_TO_DATE`), transforming a messy CSV export into a structured, deduplicated database of **56,532 analysis-ready records**.
-
----
 
 ## Key Cleaning Steps & Transformations
 
@@ -31,8 +28,6 @@ Converted text fields into strict database types so the table was ready for down
 - **Standardized dates:** Parsed US slash dates (`M/D/YYYY`) into proper `DATE` values using `STR_TO_DATE`.
 - **Numeric casting:** Stripped `$` symbols and thousand-separator commas with `REPLACE`, then enforced `DECIMAL(12,2)`, `DECIMAL(10,4)`, and `INT` constraints via `ALTER TABLE`.
 - **Schema cleanup:** Dropped leftover spreadsheet index columns (`RowIndex1`, `Unnamed`) to leave a clean, production-ready table.
-
----
 
 ## Tools & Technologies Used
 - **Database:** MySQL 8.0 (`housing_project` database)
