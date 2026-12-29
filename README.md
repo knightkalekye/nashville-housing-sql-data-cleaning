@@ -1,3 +1,4 @@
+markdown
 # Nashville Housing Data Cleaning in MySQL
 
 I cleaned **56,636 raw Nashville property sales records** using **MySQL** and **HeidiSQL** (`ROW_NUMBER()`, CTEs, self-joins, `CASE`, `STR_TO_DATE`), transforming a messy CSV export into a structured, deduplicated database of **56,532 analysis-ready records**.
