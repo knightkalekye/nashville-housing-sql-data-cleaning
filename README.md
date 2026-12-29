@@ -33,8 +33,3 @@ Converted text fields into strict database types so the table was ready for down
 - **Database:** MySQL 8.0 (`housing_project` database)
 - **SQL Client:** HeidiSQL
 - **SQL Techniques:** Window Functions (`ROW_NUMBER`), CTEs, Self-Joins, `CASE` Expressions, `STR_TO_DATE`, `NULLIF`, DDL (`ALTER TABLE`)
-
-## Repository Structure
-- `nashville_data_cleaning_queries.sql` – Complete, step-by-step SQL script used to create, clean, and transform the dataset.
-- `nashville_housing_cleaned.sql` – Exported database backup containing the final schema and 56,532 cleaned records.
-- `README.md` – Project overview, cleaning pipeline, and SQL methodology.
